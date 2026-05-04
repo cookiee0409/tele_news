@@ -1,0 +1,19 @@
+{
+  "name": "telegram-news-bot",
+  "version": "1.0.0",
+  "description": "Claude AI 기반 텔레그램 뉴스 요약 봇 + GitHub Pages 홈페이지",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "digest": "node scripts/run-digest.mjs",
+    "start": "node scripts/run-digest.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "cheerio": "^1.0.0",
+    "rss-parser": "^3.13.0"
+  }
+}
